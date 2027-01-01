@@ -1,0 +1,49 @@
+name: Show handwriting it read wrong
+description: Fair Copy turned your writing into the wrong words, letters or punctuation.
+labels: ["handwriting"]
+body:
+  - type: markdown
+    attributes:
+      value: Everything you post here is public, including pictures of your handwriting. Use a short made-up example if your page is private.
+  - type: textarea
+    id: wrote
+    attributes:
+      label: What did you write?
+      description: Type the words as they should have come out.
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What did Fair Copy put in?
+    validations:
+      required: true
+  - type: textarea
+    id: picture
+    attributes:
+      label: Picture of the writing
+      description: Optional, but it helps a lot. Drag or paste a screenshot here.
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often does this happen?
+      options:
+        - Once
+        - Sometimes
+        - Almost every time
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Which device, and what do you write with?
+      placeholder: iPad Air (M2), Apple Pencil Pro
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Which version of Fair Copy?
+      description: In Fair Copy, open Settings. The version is under About Fair Copy.
+    validations:
+      required: true

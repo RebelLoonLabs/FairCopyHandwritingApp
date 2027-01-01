@@ -1,0 +1,36 @@
+name: Report a problem
+description: Something in Fair Copy didn't work, or the app closed.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Everything you post here is public. Leave out anything private, in your words and in pictures.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Tell us what you were doing, what you expected, and what Fair Copy did. A screenshot helps.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      placeholder: |
+        1. Open a file
+        2. Write a line
+        3. Tap Undo
+  - type: input
+    id: device
+    attributes:
+      label: Which device?
+      placeholder: iPad Air (M2), iPadOS 26.1
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Which version of Fair Copy?
+      description: In Fair Copy, open Settings. The version is under About Fair Copy.
+    validations:
+      required: true
