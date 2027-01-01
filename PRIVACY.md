@@ -1,7 +1,7 @@
 # Fair Copy privacy policy
 
 Effective January 1, 2027. Fair Copy is made by an independent developer. Questions: ask on
-[Fair Copy's GitHub support page](https://github.com/RebelLoonLabs/FairCopyHandwritingApp), where anyone can see what you post.
+[Fair Copy's GitHub support page](https://github.com/RebelLoonLabs/FairCopySupport), where anyone can see what you post.
 
 ## In short
 
